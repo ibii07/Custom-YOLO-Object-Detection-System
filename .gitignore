@@ -1,0 +1,63 @@
+# ── Model Weights (large binary files) ──────────────────────────────────────
+best/
+weights/
+*.pt
+*.pth
+*.ckpt
+*.pkl
+
+# ── Dataset (too large for GitHub) ──────────────────────────────────────────
+coco8/
+datasets/
+data/images/
+data/labels/
+train2017.txt
+val.txt
+*.cache
+
+# ── Jupyter Notebook Checkpoints ────────────────────────────────────────────
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# ── Python ───────────────────────────────────────────────────────────────────
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# ── Anaconda / Conda ─────────────────────────────────────────────────────────
+anaconda_projects/
+.conda/
+conda-meta/
+
+# ── Environment ───────────────────────────────────────────────────────────────
+.env
+.venv
+env/
+venv/
+ENV/
+
+# ── OS Files ──────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── IDE ───────────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ── Logs and outputs (keep losshistory.txt — it's useful) ────────────────────
+outputs.txt
+losshistory__Copy_.txt
+
+# ── Large media ───────────────────────────────────────────────────────────────
+*.mp4
+*.avi
+*.mov
